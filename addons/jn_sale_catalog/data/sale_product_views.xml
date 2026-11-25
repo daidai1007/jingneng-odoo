@@ -1,0 +1,8 @@
+<odoo>
+  <record id="jn_sale_catalog.jingneng_product_category_cabinet" model="product.category">
+    <field name="name">机箱机柜</field>
+  </record>
+  <record id="jn_sale_catalog.jingneng_product_category_attachment" model="product.category">
+    <field name="name">附件</field>
+  </record>
+</odoo>

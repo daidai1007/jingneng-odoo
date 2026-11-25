@@ -1,0 +1,57 @@
+<odoo>
+  <record id="extend_base_view_partner_form" model="ir.ui.view">
+    <field name="name">京能 · view_partner_form</field>
+    <field name="model">res.partner</field>
+    <field name="inherit_id" ref="base.view_partner_form"/>
+    <field name="priority">0</field>
+    <field name="arch" type="xml">
+      <xpath expr="/form/sheet/notebook/page[1]/field/form/sheet/div/group/div[3]/i" position="attributes">
+        <attribute name="title">职位</attribute>
+      </xpath>
+      <xpath expr="/form/sheet/notebook/page[1]/field/form/sheet/div/group/div[2]/i" position="attributes">
+        <attribute name="title">电话</attribute>
+      </xpath>
+      <xpath expr="/form/sheet/notebook/page[1]/field/form/sheet/div/group/div[1]/i" position="attributes">
+        <attribute name="title">电子邮件</attribute>
+      </xpath>
+      <xpath expr="/form/sheet/notebook/page[1]/field/kanban/templates/t/main/div[2]/div[4]/i" position="attributes">
+        <attribute name="title">地址</attribute>
+      </xpath>
+      <xpath expr="/form/sheet/notebook/page[1]/field/kanban/templates/t/main/div[2]/div[3]/i" position="attributes">
+        <attribute name="title">职位</attribute>
+      </xpath>
+      <xpath expr="/form/sheet/notebook/page[1]/field/kanban/templates/t/main/div[2]/div[2]/i" position="attributes">
+        <attribute name="title">电话</attribute>
+      </xpath>
+      <xpath expr="/form/sheet/notebook/page[1]/field/kanban/templates/t/main/div[2]/div[1]/i" position="attributes">
+        <attribute name="title">电子邮件</attribute>
+      </xpath>
+      <xpath expr="/form/sheet/div[2]/group/div[3]/i" position="attributes">
+        <attribute name="title">电话</attribute>
+      </xpath>
+      <xpath expr="/form/sheet/div[2]/group/div[2]/i" position="attributes">
+        <attribute name="title">电子邮件</attribute>
+      </xpath>
+      <xpath expr="/form/sheet/div[2]/group/div[1]/i" position="attributes">
+        <attribute name="title">公司</attribute>
+      </xpath>
+    </field>
+  </record>
+  <record id="extend_base_res_partner_kanban_view" model="ir.ui.view">
+    <field name="name">京能 · res_partner_kanban_view</field>
+    <field name="model">res.partner</field>
+    <field name="inherit_id" ref="base.res_partner_kanban_view"/>
+    <field name="priority">0</field>
+    <field name="arch" type="xml">
+      <xpath expr="/kanban/templates/t/main/div[2]/div[3]/i" position="attributes">
+        <attribute name="title">地址</attribute>
+      </xpath>
+      <xpath expr="/kanban/templates/t/main/div[2]/div[2]/i" position="attributes">
+        <attribute name="title">电话</attribute>
+      </xpath>
+      <xpath expr="/kanban/templates/t/main/div[2]/div[1]/i" position="attributes">
+        <attribute name="title">电子邮件</attribute>
+      </xpath>
+    </field>
+  </record>
+</odoo>

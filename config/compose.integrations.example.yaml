@@ -1,0 +1,13 @@
+# Copy outside Git or into jingneng/local/ and provide your own local paths.
+# This file is an example and is not automatically loaded by the startup script.
+services:
+  odoo:
+    volumes:
+      - type: bind
+        source: ${JN_QUOTE_RULES_DIR:?Provide the original quotation source directory}
+        target: /mnt/quote-rules
+        read_only: true
+      - type: bind
+        source: ${JN_QUOTE_CONFIG_FILE:?Provide the existing private client_config.json}
+        target: /run/secrets/quote_client_config
+        read_only: true

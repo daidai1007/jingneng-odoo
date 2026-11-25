@@ -65,3 +65,4 @@ package.json
 *.backup
 **/__pycache__/
 **/client_config.json
+!/.env.example

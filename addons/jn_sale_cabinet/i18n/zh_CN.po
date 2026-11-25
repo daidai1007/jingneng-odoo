@@ -1,0 +1,398 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Jingneng Odoo 20.0\n"
+"Language: zh_CN\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid "%(attribute)s: %(values)s"
+msgstr "%(attribute)s:%(values)s"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid ""
+"A sale order line's combo item must be among its linked line's available "
+"combo items."
+msgstr "销售订单明细的组合项目必须是其链接行的可用组合项目。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid "A sale order line's product must match its combo item's product."
+msgstr "销售订单明细的产品必须与其组合项目的产品一致。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "Cannot close %(orders_name)s: must be in 'Sales Order' state."
+msgstr "无法关闭%(orders_name)s ：必须处于“销售订单”状态。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid ""
+"Cannot create an invoice. No items are available to invoice.\n"
+"\n"
+"To resolve this issue, please ensure that:\n"
+"   • The products have been delivered before attempting to invoice them.\n"
+"   • The invoicing policy of the product is configured correctly.\n"
+"\n"
+"If you want to invoice based on ordered quantities instead:\n"
+"   • For consumable or storable products, open the product, go to the "
+"'General Information' tab and change the 'Invoicing Policy' from 'Delivered "
+"Quantities' to 'Ordered Quantities'.\n"
+"   • For services (and other products), change the 'Invoicing Policy' to "
+"'Prepaid/Fixed Price'.\n"
+msgstr ""
+"无法创建发票。没有可开发票的项目。\n"
+"\n"
+"要解决此问题，请确保\n"
+"   - 在尝试开发票之前，产品已交付。\n"
+"   - 产品的发票策略配置正确。\n"
+"\n"
+"如果您想根据订单数量开具发票，请执行以下操作：\n"
+"   - 对于易耗品或可储存产品，打开产品，转到 \"常规信息 \"选项卡，将 \"开票策"
+"略 \"从 \"已交付数量 \"更改为 \"订单数量\"。\n"
+"   - 对于服务（和其他产品），将 \"开票策略 \"改为 \"预付/固定价格\"。\n"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid ""
+"Changing the company of an existing quotation might need some manual "
+"adjustments in the details of the lines. You might consider updating the "
+"prices."
+msgstr "更改现有报价的公司可能需要手动调整行的某些详细信息。可以考虑更新价格。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid "Delivered Quantity: %s"
+msgstr "已交付数量：%s"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+#: code:addons/jn_sale_cabinet/wizard/sale_order_discount.py:0
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_line_wizard_form
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+msgid "Discount"
+msgstr "折扣"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+#: code:addons/jn_sale_cabinet/wizard/sale_make_invoice_advance.py:0
+#: model:ir.model.fields,field_description:sale.field_sale_advance_payment_inv__amount
+msgid "Down Payment"
+msgstr "预付款"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid "Down Payment (Cancelled)"
+msgstr "首期付款（已取消）"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid "Down Payment (ref: %(reference)s on %(date)s)"
+msgstr "首期付款（参看：%(reference)s，日期%(date)s）"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid "Down Payment: %(date)s (Draft)"
+msgstr "首付：%(date)s（草稿）"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid "Down Payments"
+msgstr "预付款"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid "Extra line with %s"
+msgstr "附加行%s"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "Generated Orders"
+msgstr "生成的订单"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid "Invoiced Quantity: %s"
+msgstr "已开具发票的数量：%s"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "Invoicing closed"
+msgstr "开票已关闭"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "Invoicing reopened"
+msgstr "开票已重新打开"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid ""
+"It is forbidden to modify the following fields in a locked order:\n"
+"%s"
+msgstr ""
+"不能修改锁定订单中的以下字段：\n"
+"%s"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid ""
+"It seems that there is already a payment in progress for your order; you "
+"can't modify it anymore."
+msgstr "您的订单似乎已有一笔付款正在进行中，因此无法再修改。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "New"
+msgstr "新建"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "No attachment was provided"
+msgstr "未提供附件"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid ""
+"Once a sales order is confirmed, you can't remove one of its lines (we need "
+"to track if something gets invoiced or delivered).\n"
+"Set the quantity to 0 instead."
+msgstr ""
+"销售订单确认后，不允许删除订单行（系统需要跟踪开票与发货记录）。\n"
+"请将数量设置为 0。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "Only draft orders can be marked as sent directly."
+msgstr "仅订单草稿可以标记为已直接发送。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid "Option for: %s"
+msgstr "类似: %s"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+#: model:ir.model.fields,field_description:sale.field_sale_report__order_reference
+#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
+#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_line_filter
+msgid "Order"
+msgstr "订单"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid "Ordered Quantity: %(old_qty)s -> %(new_qty)s"
+msgstr "订单数量：%(old_qty)s -> %(new_qty)s"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/res_company.py:0
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "Prepayment percentage must be a valid percentage."
+msgstr "预付百分比必须为有效百分比。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+#: model:ir.model.fields.selection,name:sale.selection__sale_order__state__draft
+#: model:ir.model.fields.selection,name:sale.selection__sale_report__state__draft
+#: model_terms:ir.ui.view,arch_db:sale.product_document_search
+msgid "Quotation"
+msgstr "报价单"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "Requested date is too soon."
+msgstr "要求日期太早。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+#: model:ir.model,name:sale.model_sale_order
+#: model:ir.model.fields,field_description:sale.field_res_partner__sale_order_ids
+#: model:ir.model.fields,field_description:sale.field_res_users__sale_order_ids
+#: model:ir.model.fields.selection,name:sale.selection__sale_order__state__sale
+#: model:ir.model.fields.selection,name:sale.selection__sale_report__order_reference__sale_order
+#: model:ir.model.fields.selection,name:sale.selection__sale_report__state__sale
+#: model_terms:ir.ui.view,arch_db:sale.product_document_search
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_activity
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+msgid "Sales Order"
+msgstr "销售订单"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+msgid "Send"
+msgstr "发送"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "Some orders are not in a state requiring confirmation."
+msgstr "有些订单不需要确认。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "Template for Quotations"
+msgstr "报价单模板"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "Terms & Conditions: %s"
+msgstr "条款和条件：%s"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid ""
+"The company is required, please select one before making any other changes "
+"to the sale order."
+msgstr "“公司”为必填项目。对销售订单进行其他变更前，请设定此项。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid ""
+"The delivery date is sooner than the expected date. You may be unable to "
+"honor the delivery date."
+msgstr "交付日期早于预计日期，可能无法遵守交付日期。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid ""
+"The following sale orders %(invalid_orders)s can't be delivered. Cancelled "
+"all deliveries."
+msgstr "以下销售订单%(invalid_orders)s无法发货，已取消全部发货单。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid ""
+"The number of selected combo items must match the number of available combo "
+"choices."
+msgstr "所选组合项的数量必须与可用组合选项的数量一致。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid "The ordered quantity has been updated."
+msgstr "订单数量已更新。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "Total Advantage"
+msgstr "优惠总额"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "Upsell %(order)s for customer %(customer)s"
+msgstr "为客户%(customer)s加售%(order)s"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "View Quotation"
+msgstr "查看报价单"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "Warning for the change of your quotation's company"
+msgstr "公司报价单变更警告消息"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid ""
+"You can not delete a sent quotation or a confirmed sales order. You must "
+"first cancel it."
+msgstr "不能删除已发送的报价单或已确认的销售订单。须首先取消。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "You cannot cancel a locked order. Please unlock it first."
+msgstr "您无法取消锁定的订单。请先解锁。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "You cannot change the pricelist of a confirmed order !"
+msgstr "您不能更改已确认订单的价格表！"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid ""
+"You cannot change the type of a sale order line. Instead you should delete "
+"the current line and create a new line of the proper type."
+msgstr "无法更改销售订单明细的类型。可以删除当前行，然后为相关类型创建新行。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order_line.py:0
+msgid "You cannot modify the product of this order line."
+msgstr "你不能修改这个销售订单行的产品"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid ""
+"Your quotation contains products from company %(product_company)s whereas "
+"your quotation belongs to company %(quote_company)s. \n"
+"Please change the company of your quotation or remove the products from "
+"other companies(%(bad_products)s)."
+msgstr ""
+"该报价单包含属于公司%(product_company)s的产品，但报价单归属公司为%"
+"(quote_company)s。\n"
+"请修改报价单所属公司，或移除来自其他公司的产品%(bad_products)s。"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "sale order"
+msgstr "销售订单"
+
+#. module: jn_sale_cabinet
+#. odoo-python
+#: code:addons/jn_sale_cabinet/models/sale_order.py:0
+msgid "Template from %s"
+msgstr "模板来自%s"

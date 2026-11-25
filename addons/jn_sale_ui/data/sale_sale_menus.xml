@@ -1,0 +1,14 @@
+<odoo>
+  <record id="sale.menu_reporting_sales" model="ir.ui.menu">
+    <field name="action" ref="jn_sale_ui.action_jingneng_report_sales"/>
+  </record>
+  <record id="sale.menu_reporting_salespeople" model="ir.ui.menu">
+    <field name="action" ref="jn_sale_ui.action_jingneng_report_people"/>
+  </record>
+  <record id="sale.menu_reporting_product" model="ir.ui.menu">
+    <field name="action" ref="jn_sale_ui.action_jingneng_report_products"/>
+  </record>
+  <record id="sale.menu_reporting_customer" model="ir.ui.menu">
+    <field name="action" ref="jn_sale_ui.action_jingneng_report_customers"/>
+  </record>
+</odoo>

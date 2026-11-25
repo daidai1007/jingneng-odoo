@@ -1,0 +1,1516 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Jingneng Odoo 20.0\n"
+"Language: zh_CN\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/views/sale_file_upload_kanban/sale_file_upload_kanban_renderer.js:0
+#: code:addons/jn_sale_ui/static/src/views/sale_file_upload_list/sale_file_upload_list_renderer.js:0
+msgid ""
+"\n"
+"            If your customer runs on Odoo 18 or higher, customer data and sales order lines\n"
+"            will be automatically created. Any other pdf containing an attached\n"
+"            UBL-RequestForQuotation file will work as well.\n"
+"        "
+msgstr ""
+"\n"
+"            如果您的客户使用的是 Odoo 18 或更高版本，则客户数据和销售订单行\n"
+"将自动创建。任何其他包含附件的 PDF 文件\n"
+"UBL-RequestForQuotation 文件也同样适用。\n"
+"        "
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/product/product.xml:0
+msgid "Add"
+msgstr "添加"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/quantity_buttons/quantity_buttons.xml:0
+msgid "Add one"
+msgstr "添加一行"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/combo_configurator_dialog/combo_configurator_dialog.xml:0
+#, fuzzy
+msgid "Add to order"
+msgstr "添加到订单"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/quantity_availability/qty_at_date_widget.xml:0
+#, fuzzy
+msgid "Availability"
+msgstr "可用性"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/product_card/product_card.xml:0
+msgid "Click to configure"
+msgstr "点击进行配置"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/xml/combo_menu_widget.xml:0
+msgid "Combo"
+msgstr "组合套餐"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/product_configurator_dialog/product_configurator_dialog.xml:0
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Confirm"
+msgstr "确认"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/combo_configurator_dialog/combo_configurator_dialog.xml:0
+#: code:addons/jn_sale_ui/static/src/js/sale_order_line_field/sale_order_line_field.xml:0
+msgid "Delete"
+msgstr "删除"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/combo_configurator_dialog/combo_configurator_dialog.xml:0
+#: code:addons/jn_sale_ui/static/src/js/product_configurator_dialog/product_configurator_dialog.xml:0
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
+msgid "Discard"
+msgstr "丢弃"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/xml/discount_menu_widget.xml:0
+#: model:ir.model.fields,field_description:sale.field_res_config_settings__group_discount_per_so_line
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Discounts"
+msgstr "折扣"
+
+#. module: jn_sale_ui
+#: model:ir.model.fields,field_description:sale.field_res_config_settings__invoice_mail_template_id
+msgid "Email Template"
+msgstr "电子邮件模板"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/views/sale_file_upload_kanban/sale_file_upload_kanban_renderer.js:0
+#: code:addons/jn_sale_ui/static/src/views/sale_file_upload_list/sale_file_upload_list_renderer.js:0
+msgid "Import a request for quotation from a customer"
+msgstr "从客户导入询价单"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/combo_configurator_dialog/combo_configurator_dialog.xml:0
+#, fuzzy
+msgid "Included"
+msgstr "包括"
+
+#. module: jn_sale_ui
+#. odoo-python
+#: code:addons/jn_sale_ui/controllers/portal.py:0
+msgid "Invalid order."
+msgstr "无效订单。"
+
+#. module: jn_sale_ui
+#. odoo-python
+#: code:addons/jn_sale_ui/controllers/portal.py:0
+msgid "Invalid signature data."
+msgstr "无效的签名数据。"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/xml/discount_menu_widget.xml:0
+msgid "Manual Discount"
+msgstr "手动折扣"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/sale_order_line_field/sale_order_line_field.xml:0
+msgid "Move Down"
+msgstr "向下移动"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/sale_order_line_field/sale_order_line_field.xml:0
+msgid "Move Up"
+msgstr "向上移动"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/dashboard/dashboard.xml:0
+msgid "N/A"
+msgstr "无"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/xml/combo_menu_widget.xml:0
+msgid "No Combo Product Available"
+msgstr "没有可用的组合套餐产品"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_tree
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_tree
+msgid "Number"
+msgstr "订单编号"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/quantity_availability/qty_at_date_widget.xml:0
+#, fuzzy
+msgid "On"
+msgstr "开"
+
+#. module: jn_sale_ui
+#. odoo-python
+#: code:addons/jn_sale_ui/controllers/portal.py:0
+#: model:ir.model.fields,field_description:sale.field_sale_order__date_order
+#: model:ir.model.fields,field_description:sale.field_sale_report__date
+#: model_terms:ir.ui.view,arch_db:sale.portal_my_orders
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_sale
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+#: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
+#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+msgid "Order Date"
+msgstr "订单日期"
+
+#. module: jn_sale_ui
+#. odoo-python
+#: code:addons/jn_sale_ui/controllers/portal.py:0
+msgid "Order signed by %s"
+msgstr "订单由%s签名"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/dashboard/dashboard.js:0
+msgid "Orders to Confirm"
+msgstr "待确认订单"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/dashboard/dashboard.js:0
+msgid "Orders to Deliver"
+msgstr "待交货订单"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/dashboard/dashboard.js:0
+msgid "Orders to Invoice"
+msgstr "待开票订单"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/dashboard/dashboard.js:0
+msgid "Orders to Upsell"
+msgstr "待加售订单"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/product_list/product_list.xml:0
+#: model:ir.model,name:sale.model_product_template
+#: model:ir.model.fields,field_description:sale.field_sale_order_line__product_id
+#: model:ir.model.fields,field_description:sale.field_sale_report__product_tmpl_id
+#: model_terms:ir.ui.view,arch_db:sale.sale_report_view_tree
+#: model_terms:ir.ui.view,arch_db:sale.view_analytic_lines_service_search
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+#: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
+#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
+#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_line_filter
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Product"
+msgstr "产品"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/combo_configurator_dialog/combo_configurator_dialog.xml:0
+#: code:addons/jn_sale_ui/static/src/js/product/product.xml:0
+#: code:addons/jn_sale_ui/static/src/js/product_card/product_card.xml:0
+msgid "Product Image"
+msgstr "产品图像"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/quantity_buttons/quantity_buttons.xml:0
+#: model:ir.model.fields,field_description:sale.field_sale_order_line__product_uom_qty
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
+#: model_terms:ir.ui.view,arch_db:sale.sale_report_view_tree
+#: model_terms:ir.ui.view,arch_db:sale.view_analytic_lines_service_list
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "Quantity"
+msgstr "数量"
+
+#. module: jn_sale_ui
+#. odoo-python
+#: code:addons/jn_sale_ui/controllers/portal.py:0
+msgid "Quotation viewed by customer %s"
+msgstr "客户%s查看的报价单"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/product/product.xml:0
+#, fuzzy
+msgid "Remove"
+msgstr "移除"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/quantity_buttons/quantity_buttons.xml:0
+msgid "Remove one"
+msgstr "移除一行"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/sale_action_helper/sale_action_helper_dialog.xml:0
+msgid "Sale"
+msgstr "销售"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/dashboard/dashboard.js:0
+#: model:ir.actions.act_window,name:sale.action_orders
+#: model:ir.actions.act_window,name:sale.action_orders_salesteams
+#: model:ir.actions.act_window,name:sale.action_orders_to_invoice_salesteams
+#: model:ir.model.fields,field_description:sale.field_payment_transaction__sale_order_ids
+#: model:ir.ui.menu,name:sale.menu_sales_config
+#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
+#: model_terms:ir.ui.view,arch_db:sale.portal_my_home_menu_sale
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_tree
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_quotation
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_sale
+#: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
+#: model_terms:ir.ui.view,arch_db:sale.view_sale_order_calendar
+#: model_terms:ir.ui.view,arch_db:sale.view_sale_order_graph
+#: model_terms:ir.ui.view,arch_db:sale.view_sale_order_pivot
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_tree
+msgid "Sales Orders"
+msgstr "销售订单"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/dashboard/dashboard.js:0
+msgid "Sales Revenue"
+msgstr "销售收入"
+
+#. module: jn_sale_ui
+#: model:ir.actions.server,name:sale.model_sale_order_send_mail
+msgid "Send an email"
+msgstr "发送电子邮件"
+
+#. module: jn_sale_ui
+#. odoo-python
+#: code:addons/jn_sale_ui/controllers/portal.py:0
+msgid "Signature is missing."
+msgstr "缺少签名。"
+
+#. module: jn_sale_ui
+#. odoo-python
+#: code:addons/jn_sale_ui/controllers/portal.py:0
+msgid "The access token is invalid."
+msgstr "访问令牌无效。"
+
+#. module: jn_sale_ui
+#. odoo-python
+#: code:addons/jn_sale_ui/controllers/portal.py:0
+msgid "The amount is lower than the prepayment amount."
+msgstr "该金额小于预付款金额。"
+
+#. module: jn_sale_ui
+#. odoo-python
+#: code:addons/jn_sale_ui/controllers/portal.py:0
+msgid "The order is not in a state requiring customer signature."
+msgstr "订单不处于需要客户签名的状态。"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/product/product.xml:0
+msgid "This option or combination of options is not available"
+msgstr "此选项或选项组合不可用"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/dashboard/dashboard.js:0
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_quotation
+msgid "To Confirm"
+msgstr "待确认"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/dashboard/dashboard.js:0
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_quotation
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_sale
+msgid "To Deliver"
+msgstr "待交货"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/dashboard/dashboard.js:0
+#: model:ir.model.fields.selection,name:sale.selection__sale_order__invoice_status__to_invoice
+#: model:ir.model.fields.selection,name:sale.selection__sale_order_line__invoice_status__to_invoice
+#: model:ir.model.fields.selection,name:sale.selection__sale_report__invoice_status__to_invoice
+#: model:ir.model.fields.selection,name:sale.selection__sale_report__line_invoice_status__to_invoice
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_quotation
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_sale
+#: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
+#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_line_filter
+msgid "To Invoice"
+msgstr "待开票"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/dashboard/dashboard.js:0
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_quotation
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_sale
+msgid "To Upsell"
+msgstr "待加售"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/upload_rfq_cog_menu/upload_rfq_cog_menu.xml:0
+msgid "Upload Request For Quotation"
+msgstr "上传报价请求"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/js/sale_action_helper/sale_action_helper_dialog.xml:0
+#, fuzzy
+msgid "Your browser does not support iframe."
+msgstr "您的浏览器不支持 iframe。"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/fields/sale_order_line_field/sale_order_line_field.xml:0
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Add Section"
+msgstr "添加节"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/fields/sale_order_line_field/sale_order_line_field.xml:0
+msgid "Delete"
+msgstr "删除"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/views/components/template_dropdown.xml:0
+msgid "New"
+msgstr "新建"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/views/components/template_dropdown.xml:0
+msgid "New Quotation"
+msgstr "新报价"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/fields/sale_order_line_field/sale_order_line_field.xml:0
+msgid "New Section"
+msgstr "新章节"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/fields/sale_order_line_field/sale_order_line_field.xml:0
+msgid "Save as Template"
+msgstr "保存为模版"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/fields/sale_order_line_field/sale_order_line_field.xml:0
+#: code:addons/jn_sale_ui/static/src/fields/sale_order_template_line_field/sale_order_template_line_field.xml:0
+msgid "Set Optional"
+msgstr "设置可选"
+
+#. module: jn_sale_ui
+#. odoo-javascript
+#: code:addons/jn_sale_ui/static/src/fields/sale_order_line_field/sale_order_line_field.xml:0
+#: code:addons/jn_sale_ui/static/src/fields/sale_order_template_line_field/sale_order_template_line_field.xml:0
+msgid "Unset Optional"
+msgstr "未设置 可选"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Partners"
+msgstr "合作伙伴"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Potential duplicates:"
+msgstr "潜在重复项目："
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "(Same"
+msgstr "（相同"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_res_partner_kanban_view
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sales_team_crm_team_view_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+msgid "Archived"
+msgstr "已归档"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Name (company or person)"
+msgstr "名称（公司或个人）"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Company Employer"
+msgstr "公司雇主"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Email"
+msgstr "邮箱"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Phone"
+msgstr "电话"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Street..."
+msgstr "街道..."
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Street 2..."
+msgstr "详细地址..."
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "City"
+msgstr "城市"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "State"
+msgstr "省/州"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "ZIP"
+msgstr "邮政编码"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Country"
+msgstr "国家/地区"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "e.g. BE0477472701"
+msgstr "例如：BE0477472701"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "e.g. Sales Director"
+msgstr "例如：销售总监"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Website"
+msgstr "网站"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "e.g. https://www.odoo.com"
+msgstr "例如：https://www.zhimanwu.com"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "e.g. \"B2B\", \"VIP\", \"Consulting\", ..."
+msgstr "例如：\"B2B\"、\"VIP\"、\"咨询\"......"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Contacts"
+msgstr "联系人"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "address"
+msgstr "地址"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Contact / Address"
+msgstr "联系人/地址"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Name"
+msgstr "名称"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "e.g. Brandon Freeman"
+msgstr "例如：Brandom Freeman"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Job title"
+msgstr "工作头衔"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Internal notes..."
+msgstr "内部备注..."
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Sales & Purchase"
+msgstr "销售与采购"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Sales"
+msgstr "销售"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Purchase"
+msgstr "采购"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Misc"
+msgstr "杂项"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Reference"
+msgstr "参考号"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sales_team_crm_team_view_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+msgid "Visible to all"
+msgstr "对所有人可见"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_base_view_partner_form
+msgid "Notes"
+msgstr "备注"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sales_team_crm_team_view_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+msgid "Sales Team"
+msgstr "销售团队"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sales_team_crm_team_view_form
+msgid "Working in multiple teams?"
+msgstr "在多个团队工作？"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sales_team_crm_team_view_form
+msgid "Activate \"Multi-team\""
+msgstr "启用“多团队”"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sales_team_crm_team_view_form
+msgid "e.g. North America"
+msgstr "例如：北美洲"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sales_team_crm_team_view_form
+msgid "Team Details"
+msgstr "团队详情"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sales_team_crm_team_view_form
+msgid "Members"
+msgstr "成员"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sales_team_crm_team_view_form
+msgid "Avatar"
+msgstr "形象"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "Tax ID"
+msgstr "税务识别码"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "Pro Forma Invoice #"
+msgstr "形式发票编号 #"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_portal_my_quotations
+msgid "Quotation #"
+msgstr "报价单#"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "Order #"
+msgstr "订单#"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "Invoicing and Shipping Address"
+msgstr "开票与送货地址"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "Invoicing Address"
+msgstr "开票地址"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "Shipping Address"
+msgstr "送货地址"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "Your Reference"
+msgstr "您的参考："
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "Issued Date"
+msgstr "发布日期"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_portal_my_quotations
+msgid "Quotation Date"
+msgstr "报价单日期"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "Incoterm"
+msgstr "国际贸易术语"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_tree
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Delivery Date"
+msgstr "交付日期"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "Contact"
+msgstr "联系人"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Description"
+msgstr "描述"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "Unit Price"
+msgstr "单价"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Disc.%"
+msgstr "折扣%"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "Taxes"
+msgstr "税费"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Amount"
+msgstr "金额"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "A section title"
+msgstr "分节标题"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "A note, whose content usually applies to the section or product above."
+msgstr "备注，其内容通常适用于上述部分或产品。"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "Combo Product"
+msgstr "组合产品"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "Bacon Burger"
+msgstr "培根汉堡"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "units"
+msgstr "单位"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "Tax 15%"
+msgstr "税率15%"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "Section Summary"
+msgstr "节小计"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "Signature"
+msgstr "签名"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "The payment should also be transmitted with love"
+msgstr "付款也应该用爱传递"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "Fiscal Position Remark:"
+msgstr "财政状况备注："
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "No further requirements for this payment"
+msgstr "该付款无其他要求"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+msgid "Templates"
+msgstr "模板"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+msgid "e.g. Standard Consultancy Package"
+msgstr "例如标准咨询套餐"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+msgid "Lines"
+msgstr "行"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+msgid "Quotation Template Lines"
+msgstr "报价模板明细行"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Section"
+msgstr "小节"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Note"
+msgstr "备注"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+msgid "Add a product"
+msgstr "添加产品"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+msgid "Add a section"
+msgstr "添加小节"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+msgid "Add a note"
+msgstr "添加备注"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Catalog"
+msgstr "目录"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Type to find a product..."
+msgstr "键入以查找产品..."
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Product Variant"
+msgstr "产品变体"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+msgid "Enter a Description"
+msgstr "输入说明"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+msgid "Disc %"
+msgstr "折扣%"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+msgid "Terms & Conditions"
+msgstr "条款和条件"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+msgid ""
+"The Administrator can set default Terms & Conditions in Sales Settings. "
+"Terms set here will show up instead if you select this quotation template."
+msgstr "管理员可以在“销售设置”中设置默认条款和条件。如果您选择此报价模板，将显示此处设置的条款。"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+msgid "Settings"
+msgstr "设置"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Confirmation"
+msgstr "确认"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Invoicing"
+msgstr "发票"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_view_activity
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Sales Order"
+msgstr "销售订单"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_tree
+msgid "Create Invoices"
+msgstr "创建发票"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_tree
+msgid "Tax Total"
+msgstr "总税额"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_tree
+msgid "Total Tax Included"
+msgstr "含税总额"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Capture Transaction"
+msgstr "捕获交易"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Void Transaction"
+msgstr "无效交易"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid ""
+"Are you sure you want to void the authorized transaction? This action can't "
+"be undone."
+msgstr "确定取消授权交易？该动作不可撤销。"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Create Invoice"
+msgstr "创建发票"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Send"
+msgstr "发送"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Send PRO FORMA Invoice"
+msgstr "发送形式发票"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Unlock"
+msgstr "解锁"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Preview"
+msgstr "预览"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Cancel"
+msgstr "取消"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid ""
+"Cancelling this order will set its status to 'Cancelled' and will update "
+"related documents and processes. Are you sure?"
+msgstr "取消此订单将使其状态变为“已取消”，并更新相关文档和流程。您确定吗？"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Lock"
+msgstr "锁定"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid ""
+"If the sale is locked, you can not modify it anymore. However, you will "
+"still be able to invoice or deliver."
+msgstr "无法修改已锁定的销售，但仍可以开票或交付。"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Reopen Invoicing"
+msgstr "重新开启发票"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Warning: This quote contains archived product(s)"
+msgstr "提醒：此报价包含归档产品"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Warning: this order might be a duplicate of"
+msgstr "警告：此账单可能与以下项目重复："
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Duplicated Documents"
+msgstr "重复的文件"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Invoices"
+msgstr "发票"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Payments"
+msgstr "付款"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Locked"
+msgstr "已锁定"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Type to find a customer..."
+msgstr "输入并搜索客户..."
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Immediate"
+msgstr "立即"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "This product is archived"
+msgstr "该产品已归档"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Delivered"
+msgstr "已交付"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Invoiced"
+msgstr "已开具发票"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+msgid "days"
+msgstr "天"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Section Name (eg. Products, Services)"
+msgstr "小节名称（例如：产品，服务）"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Subsection Name"
+msgstr "小节名称"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Hide Composition"
+msgstr "隐藏组合"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Hide Prices"
+msgstr "隐藏价格"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Sales Order Lines"
+msgstr "销售订单明细"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Add Line"
+msgstr "添加明细行"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Add Note"
+msgstr "添加备注"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Enter a description..."
+msgstr "输入说明……"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Tax Excl."
+msgstr "不含税"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Tax Incl."
+msgstr "含税"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Line"
+msgstr "明细行"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Quantity:"
+msgstr "数量："
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Discount:"
+msgstr "折扣:"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "Discount"
+msgstr "折扣"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Other Info"
+msgstr "其他信息"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Shipping"
+msgstr "发货"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Tracking"
+msgstr "跟踪"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+msgid "Search Sales Order"
+msgstr "搜索销售订单"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+msgid "Order"
+msgstr "订单"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+msgid "Activities of"
+msgstr "活动："
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+msgid "Activity type"
+msgstr "活动类型"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+msgid "My Activities"
+msgstr "我的活动"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+msgid "My Orders"
+msgstr "我的订单"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+msgid "Late Activities"
+msgstr "最近活动"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+msgid "Show all records whose next activity date is past"
+msgstr "显示所有逾期未完成活动的记录"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+msgid "Today Activities"
+msgstr "今日活动"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+msgid "Future Activities"
+msgstr "未来活动"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+msgid "Salesperson"
+msgstr "销售人员"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+msgid "Customer"
+msgstr "客户"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+msgid "Payment Method"
+msgstr "付款方式"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_sales_order_filter
+msgid "Currency"
+msgstr "币别"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_portal_my_quotations
+msgid "There are currently no quotations for your account."
+msgstr "您的账户当前没有报价单。"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_portal_my_quotations
+msgid "Total"
+msgstr "总计"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_portal_my_quotations
+msgid "Cancelled"
+msgstr "已取消"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "Sales Order for"
+msgstr "销售订单对象"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "Quotation for"
+msgstr "报价单对象"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Download"
+msgstr "下载"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "Tax:"
+msgstr "税："
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "Documents"
+msgstr "文档"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "Delivery & Billing"
+msgstr "送货及开账单"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "Billing"
+msgstr "开账单"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "Delivery"
+msgstr "送货"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_portal_my_quotations
+msgid "<i class=\"oi oi-fw\" data-icon=\"close\"/> Cancelled"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"close\"/>已取消"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_portal_my_quotations
+msgid "<i class=\"oi oi-fw\" data-icon=\"schedule\"/> Expired"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"schedule\"/>已过期"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid ""
+"<i class=\"oi\" data-icon=\"lock\"/>\n"
+"                    Locked"
+msgstr ""
+"<i class=\"oi\" data-icon=\"lock\"/>\n"
+"                    已锁定"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "<span class=\"badge text-bg-info\">Billing</span>"
+msgstr "<span class=\"badge text-bg-info\">开账单</span>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "<span class=\"badge text-bg-info\">Delivery &amp; Billing</span>"
+msgstr "<span class=\"badge text-bg-info\">送货及开账单</span>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "<span class=\"badge text-bg-info\">Delivery</span>"
+msgstr "<span class=\"badge text-bg-info\">送货</span>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid ""
+"<span class=\"oi text-warning me-1\" data-icon=\"warning\" title=\"This "
+"product is archived\" invisible=\"state not in ['draft', 'sent'] or not "
+"is_product_archived\"/>"
+msgstr ""
+"<span class=\"oi text-warning me-1\" data-icon=\"warning\" title=\"该产品已归档\" "
+"invisible=\"state not in ['draft', 'sent'] or not is_product_archived\"/>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "<span>Amount</span>"
+msgstr "<span>金额</span>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "<span>Disc.%</span>"
+msgstr "<span>折扣%</span>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "<span>Discount</span>"
+msgstr "<span>折扣</span>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "<span>Tax:</span>"
+msgstr "<span>税：</span>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "<span>Taxes</span>"
+msgstr "<span>税费</span>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "<span>Warning: This quote contains archived product(s)</span>"
+msgstr "<span>提醒：此报价包含归档产品</span>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "<span>Warning: this order might be a duplicate of</span>"
+msgstr "<span>警告：此账单可能与以下项目重复：</span>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "<span>×</span>"
+msgstr "<span>×</span>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid ""
+"<strong>\n"
+"                        Invoicing Address\n"
+"                    </strong>"
+msgstr ""
+"<strong>\n"
+"                        开票地址\n"
+"                    </strong>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid ""
+"<strong>\n"
+"                        Shipping Address\n"
+"                    </strong>"
+msgstr ""
+"<strong>\n"
+"                        送货地址\n"
+"                    </strong>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid ""
+"<strong>\n"
+"                    Invoicing and Shipping Address\n"
+"                </strong>"
+msgstr ""
+"<strong>\n"
+"                    开票与送货地址\n"
+"                </strong>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+#, fuzzy
+msgid "<strong>Contact</strong>"
+msgstr "<strong>联系人</strong>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "<strong>Delivery Date</strong>"
+msgstr "<strong>送货日期</strong>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "<strong>Expiration</strong>"
+msgstr "<strong>到期：</strong>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "<strong>Fiscal Position Remark:</strong>"
+msgstr "<strong>财政状况备注：</strong>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+#, fuzzy
+msgid "<strong>Incoterm</strong>"
+msgstr "<strong>国际贸易术语</strong>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "<strong>Signature</strong>"
+msgstr "<strong>签名</strong>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "<strong>Your Reference</strong>"
+msgstr "<strong>您的参考：</strong>"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+#, fuzzy
+msgid "Cancel Order"
+msgstr "取消订单"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "Mitchell Admin"
+msgstr "Mitchell Admin"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+#, fuzzy
+msgid "No, go back"
+msgstr "不，返回"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Order Lines"
+msgstr "订单明细"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "Oscar Morgan"
+msgstr "Oscar Morgan"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_portal_my_quotations
+msgid "Quotations"
+msgstr "报价单"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_report_saleorder_document
+msgid "SO0000"
+msgstr "SO0000"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Set to Quotation"
+msgstr "为报价单设置"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Terms and conditions..."
+msgstr "条款和条件......"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_tree
+msgid "Total Tax Excluded"
+msgstr "不含税总额"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_portal_my_quotations
+msgid "Valid Until"
+msgstr "有效期至"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_sale_order_portal_content
+msgid "Valid until"
+msgstr "有效期至"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_view_order_form
+msgid "Yes, cancel order"
+msgstr "是的，取消订单"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sale_management_sale_order_template_view_form
+msgid "Quotation Validity"
+msgstr "报价有效期"
+
+#. module: jn_sale_ui
+#: model_terms:ir.ui.view,arch_db:jn_sale_ui.extend_sales_team_crm_team_view_form
+msgid ""
+"<i class=\"oi oi-filled me-1\" data-icon=\"mail\" role=\"img\" aria-"
+"label=\"Email\" title=\"Email\"/>"
+msgstr ""
+"<i class=\"oi oi-filled me-1\" data-icon=\"mail\" role=\"img\" aria-"
+"label=\"Email\" title=\"Email\"/>"

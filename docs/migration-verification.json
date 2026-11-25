@@ -1,0 +1,16 @@
+{
+  "core_audited_paths": 58,
+  "core_matching_baseline": 58,
+  "core_mismatches": [],
+  "secret_match_paths": [],
+  "module_file_counts": {
+    "jn_sale_catalog": 15,
+    "jn_sale_cabinet": 20,
+    "jn_sale_ui": 56
+  },
+  "tests": "15 passed on a fresh database; prior install and upgrade checks passed",
+  "browser": "Chinese new quotation form rendered with no console/page errors",
+  "native_runtime_modified": false,
+  "legacy_quote_or_ocr_service_live_calls_in_tests": false,
+  "tested_database": "jn_sales_test_20261125163009_d7e0f1"
+}

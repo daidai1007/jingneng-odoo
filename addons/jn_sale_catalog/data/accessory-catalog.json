@@ -1,0 +1,2819 @@
+{
+  "schema": 1,
+  "source": {
+    "endpoint": "https://ai-quote-dual-test.onrender.com/api/attachments/catalog?v=2",
+    "status": "ACTIVE",
+    "catalog_version": "xlsx-7b6fcb18de6f8969-r5",
+    "checked_at": "2026-11-17T17:21:14.504483+08:00"
+  },
+  "items": [
+    {
+      "item_name": "行程开关",
+      "category_level1": "照明灯/行程开关",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "风机KA1238DC/24V(国产)",
+      "category_level1": "风机",
+      "category_level2": "风机KA1238DC/24V",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "塑料标牌",
+      "category_level1": "其他附件",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "风机SG22060HA2/220V（国产）",
+      "category_level1": "风机",
+      "category_level2": "风机SG22060HA2/220V",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "照明灯220V长款",
+      "category_level1": "照明灯/行程开关",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JP控制柜侧板",
+      "category_level1": "侧板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": 400,
+        "height_mm": 1800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "照明灯220V短款",
+      "category_level1": "照明灯/行程开关",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JP控制柜侧板",
+      "category_level1": "侧板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": 600,
+        "height_mm": 1800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JP控制柜侧板",
+      "category_level1": "侧板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": 600,
+        "height_mm": 2000,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "照明灯24V-0.28m",
+      "category_level1": "照明灯/行程开关",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "照明灯24V-0.6m",
+      "category_level1": "照明灯/行程开关",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JP控制柜侧板",
+      "category_level1": "侧板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": 800,
+        "height_mm": 2000,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JP控制柜侧板",
+      "category_level1": "侧板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": 600,
+        "height_mm": 2200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JP控制柜侧板",
+      "category_level1": "侧板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": 800,
+        "height_mm": 2200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "安装板",
+      "category_level1": "安装板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 1800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "安装板",
+      "category_level1": "安装板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": null,
+        "height_mm": 1800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "安装板",
+      "category_level1": "安装板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": null,
+        "height_mm": 1800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "安装板",
+      "category_level1": "安装板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": null,
+        "height_mm": 1800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "安装板",
+      "category_level1": "安装板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 2000,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "安装板",
+      "category_level1": "安装板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": null,
+        "height_mm": 2000,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "安装板",
+      "category_level1": "安装板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": null,
+        "height_mm": 2000,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "安装板",
+      "category_level1": "安装板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": null,
+        "height_mm": 2000,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "安装板",
+      "category_level1": "安装板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 2200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "安装板",
+      "category_level1": "安装板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": null,
+        "height_mm": 2200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "安装板",
+      "category_level1": "安装板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": null,
+        "height_mm": 2200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "安装板",
+      "category_level1": "安装板",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": null,
+        "height_mm": 2200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定立柱",
+      "category_level1": "安装附件",
+      "category_level2": "固定立柱",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": 1600,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定立柱",
+      "category_level1": "安装附件",
+      "category_level2": "固定立柱",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": 1800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定立柱",
+      "category_level1": "安装附件",
+      "category_level2": "固定立柱",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": 2000,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定立柱",
+      "category_level1": "安装附件",
+      "category_level2": "固定立柱",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": 2200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "三排安装梁",
+      "category_level1": "安装附件",
+      "category_level2": "三排纵梁",
+      "model_code": "JP760240",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "三排安装梁",
+      "category_level1": "安装附件",
+      "category_level2": "三排纵梁",
+      "model_code": "JP760250",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "三排安装梁",
+      "category_level1": "安装附件",
+      "category_level2": "三排纵梁",
+      "model_code": "JP760260",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "三排安装梁",
+      "category_level1": "安装附件",
+      "category_level2": "三排纵梁",
+      "model_code": "JP760280",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "三排安装梁",
+      "category_level1": "安装附件",
+      "category_level2": "三排纵梁",
+      "model_code": "JP760210",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "分段板",
+      "category_level1": "安装附件",
+      "category_level2": "分段板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 50,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "分段板",
+      "category_level1": "安装附件",
+      "category_level2": "分段板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": null,
+        "height_mm": 50,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "分段板",
+      "category_level1": "安装附件",
+      "category_level2": "分段板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": null,
+        "height_mm": 50,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "分段板",
+      "category_level1": "安装附件",
+      "category_level2": "分段板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": null,
+        "height_mm": 50,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "分段板",
+      "category_level1": "安装附件",
+      "category_level2": "分段板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "分段板",
+      "category_level1": "安装附件",
+      "category_level2": "分段板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": null,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "分段板",
+      "category_level1": "安装附件",
+      "category_level2": "分段板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": null,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "分段板",
+      "category_level1": "安装附件",
+      "category_level2": "分段板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": null,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "分段板",
+      "category_level1": "安装附件",
+      "category_level2": "分段板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 150,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "分段板",
+      "category_level1": "安装附件",
+      "category_level2": "分段板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": null,
+        "height_mm": 150,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "分段板",
+      "category_level1": "安装附件",
+      "category_level2": "分段板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": null,
+        "height_mm": 150,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "分段板",
+      "category_level1": "安装附件",
+      "category_level2": "分段板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": null,
+        "height_mm": 150,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "绑线条",
+      "category_level1": "安装附件",
+      "category_level2": "绑线条",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 400,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 600,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": 600,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": 600,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": 600,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 800,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": 800,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": 800,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": 800,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 400,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 600,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": 600,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": 600,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": 600,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 800,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": 800,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": 800,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "固定底座",
+      "category_level1": "底座",
+      "category_level2": "固定底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": 800,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 400,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 600,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": 600,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": 600,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": 600,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 800,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": 800,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": 800,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": 800,
+        "height_mm": 100,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 400,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 600,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": 600,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": 600,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": 600,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 800,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": 800,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": 800,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "活动底座",
+      "category_level1": "底座",
+      "category_level2": "活动底座",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": 800,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "A3资料盒",
+      "category_level1": "资料盒",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "A4资料盒",
+      "category_level1": "资料盒",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "风机KA1238HA2/B(卡固)",
+      "category_level1": "风机",
+      "category_level2": "风机KA1238HA2/B",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "风机KA1238DC/24V(卡固)",
+      "category_level1": "风机",
+      "category_level2": "风机KA1238DC/24V",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "风机KA1725HA2/B(卡固)",
+      "category_level1": "风机",
+      "category_level2": "风机KA1725HA2/B",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "风机KA1725DC/24V(卡固)",
+      "category_level1": "风机",
+      "category_level2": "风机KA1725DC/24V",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "风机KA2072HA2/B(卡固)",
+      "category_level1": "风机",
+      "category_level2": "风机KA2072HA2/B",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "风机KA1238HA2/B(国产)",
+      "category_level1": "风机",
+      "category_level2": "风机KA1238HA2/B",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "风机KA1725HA2/B(国产)",
+      "category_level1": "风机",
+      "category_level2": "风机KA1725HA2/B",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "风机KA1725DC/24V(国产)",
+      "category_level1": "风机",
+      "category_level2": "风机KA1725DC/24V",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "风机KA2072HA2/B(国产)",
+      "category_level1": "风机",
+      "category_level2": "风机KA2072HA2/B",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "过滤网FU-9803A(卡固)",
+      "category_level1": "滤网",
+      "category_level2": "过滤网FU-9803A",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": "7035色"
+      }
+    },
+    {
+      "item_name": "风机KA22060HA2B/220V（卡固）",
+      "category_level1": "风机",
+      "category_level2": "风机KA22060HA2B/220V",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "过滤网FU-9804A(卡固)",
+      "category_level1": "滤网",
+      "category_level2": "过滤网FU-9804A",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": "7035色"
+      }
+    },
+    {
+      "item_name": "过滤网FU-9805A(卡固)",
+      "category_level1": "滤网",
+      "category_level2": "过滤网FU-9805A",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": "7035色"
+      }
+    },
+    {
+      "item_name": "过滤网FU-9806A(卡固)",
+      "category_level1": "滤网",
+      "category_level2": "过滤网FU-9806A",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": "7035色"
+      }
+    },
+    {
+      "item_name": "过滤网FU-9803A(国产)",
+      "category_level1": "滤网",
+      "category_level2": "过滤网FU-9803A",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": "7035色"
+      }
+    },
+    {
+      "item_name": "过滤网FU-9804A(国产)",
+      "category_level1": "滤网",
+      "category_level2": "过滤网FU-9804A",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": "7035色"
+      }
+    },
+    {
+      "item_name": "过滤网FU-9805A(国产)",
+      "category_level1": "滤网",
+      "category_level2": "过滤网FU-9805A",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": "7035色"
+      }
+    },
+    {
+      "item_name": "过滤网FU-9806A(国产)",
+      "category_level1": "滤网",
+      "category_level2": "过滤网FU-9806A",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": "7035色"
+      }
+    },
+    {
+      "item_name": "JA、JE单开门改为双开门",
+      "category_level1": "门变形",
+      "category_level2": "",
+      "model_code": "所有型号",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JS、JP单开门改为上下门",
+      "category_level1": "门变形",
+      "category_level2": "",
+      "model_code": "所有型号",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JS、JP单开门改为双开门",
+      "category_level1": "门变形",
+      "category_level2": "",
+      "model_code": "所有型号",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JS、JP后背板改为单开门",
+      "category_level1": "门变形",
+      "category_level2": "",
+      "model_code": "所有型号",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JS、JP后背板改为双开门",
+      "category_level1": "门变形",
+      "category_level2": "",
+      "model_code": "所有型号",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JA、JE箱小方锁改为搭扣锁(1把)",
+      "category_level1": "门变形",
+      "category_level2": "",
+      "model_code": "所有型号",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JA、JE顶部加吊环(2个)",
+      "category_level1": "门变形",
+      "category_level2": "",
+      "model_code": "所有型号",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "平面锁改为MS830锁",
+      "category_level1": "门变形",
+      "category_level2": "",
+      "model_code": "所有型号",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "并柜件",
+      "category_level1": "并柜件",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "内门",
+      "category_level1": "控制箱附件",
+      "category_level2": "内门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 300,
+        "depth_mm": null,
+        "height_mm": 380,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "内门",
+      "category_level1": "控制箱附件",
+      "category_level2": "内门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 380,
+        "depth_mm": null,
+        "height_mm": 380,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "内门",
+      "category_level1": "控制箱附件",
+      "category_level2": "内门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 400,
+        "depth_mm": null,
+        "height_mm": 400,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "内门",
+      "category_level1": "控制箱附件",
+      "category_level2": "内门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 400,
+        "depth_mm": null,
+        "height_mm": 500,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "内门",
+      "category_level1": "控制箱附件",
+      "category_level2": "内门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 380,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "内门",
+      "category_level1": "控制箱附件",
+      "category_level2": "内门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 380,
+        "depth_mm": null,
+        "height_mm": 600,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "内门",
+      "category_level1": "控制箱附件",
+      "category_level2": "内门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 500,
+        "depth_mm": null,
+        "height_mm": 400,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "内门",
+      "category_level1": "控制箱附件",
+      "category_level2": "内门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 760,
+        "depth_mm": null,
+        "height_mm": 760,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JK安装板",
+      "category_level1": "控制箱附件",
+      "category_level2": "JK安装板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 150,
+        "depth_mm": null,
+        "height_mm": 150,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JK安装板",
+      "category_level1": "控制箱附件",
+      "category_level2": "JK安装板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 200,
+        "depth_mm": null,
+        "height_mm": 150,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JK安装板",
+      "category_level1": "控制箱附件",
+      "category_level2": "JK安装板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 200,
+        "depth_mm": null,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JK安装板",
+      "category_level1": "控制箱附件",
+      "category_level2": "JK安装板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 300,
+        "depth_mm": null,
+        "height_mm": 150,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JK安装板",
+      "category_level1": "控制箱附件",
+      "category_level2": "JK安装板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 300,
+        "depth_mm": null,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JK安装板",
+      "category_level1": "控制箱附件",
+      "category_level2": "JK安装板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 400,
+        "depth_mm": null,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "JK安装板",
+      "category_level1": "控制箱附件",
+      "category_level2": "JK安装板",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制箱附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 380,
+        "depth_mm": null,
+        "height_mm": 300,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制箱附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 380,
+        "depth_mm": null,
+        "height_mm": 300,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制箱附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 400,
+        "depth_mm": null,
+        "height_mm": 400,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制箱附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 500,
+        "depth_mm": null,
+        "height_mm": 400,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制箱附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 380,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制箱附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 380,
+        "depth_mm": null,
+        "height_mm": 600,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制箱附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 500,
+        "depth_mm": null,
+        "height_mm": 500,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制箱附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 760,
+        "depth_mm": null,
+        "height_mm": 760,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制箱附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 600,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制箱附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 760,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制箱附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "壁挂件",
+      "category_level1": "控制箱附件",
+      "category_level2": "壁挂件",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "重型壁挂件",
+      "category_level1": "控制箱附件",
+      "category_level2": "重型壁挂件",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制箱附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 200,
+        "depth_mm": 150,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制箱附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 300,
+        "depth_mm": 210,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制箱附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 380,
+        "depth_mm": 155,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制箱附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 380,
+        "depth_mm": 210,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制箱附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 400,
+        "depth_mm": 210,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制箱附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 210,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制箱附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 350,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制箱附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 500,
+        "depth_mm": 300,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制箱附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 250,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制箱附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 760,
+        "depth_mm": 210,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "内门",
+      "category_level1": "控制柜附件",
+      "category_level2": "内门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 1800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "内门",
+      "category_level1": "控制柜附件",
+      "category_level2": "内门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": null,
+        "height_mm": 1800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "内门",
+      "category_level1": "控制柜附件",
+      "category_level2": "内门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 2000,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "内门",
+      "category_level1": "控制柜附件",
+      "category_level2": "内门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": null,
+        "height_mm": 2000,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "内门",
+      "category_level1": "控制柜附件",
+      "category_level2": "内门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 2200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "内门",
+      "category_level1": "控制柜附件",
+      "category_level2": "内门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": null,
+        "height_mm": 2200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "无孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "无孔承板",
+      "model_code": "JP791064",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "无孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "无孔承板",
+      "model_code": "JP791084",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "无孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "无孔承板",
+      "model_code": "JP791004",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "无孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "无孔承板",
+      "model_code": "JP791024",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "无孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "无孔承板",
+      "model_code": "JP791065",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "无孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "无孔承板",
+      "model_code": "JP791085",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "无孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "无孔承板",
+      "model_code": "JP791005",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "无孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "无孔承板",
+      "model_code": "JP791025",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "无孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "无孔承板",
+      "model_code": "JP791066",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "无孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "无孔承板",
+      "model_code": "JP791086",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "无孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "无孔承板",
+      "model_code": "JP791006",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "无孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "无孔承板",
+      "model_code": "JP791026",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "无孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "无孔承板",
+      "model_code": "JP791068",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "无孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "无孔承板",
+      "model_code": "JP791088",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "无孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "无孔承板",
+      "model_code": "JP791008",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "无孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "无孔承板",
+      "model_code": "JP791028",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "有孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "有孔承板",
+      "model_code": "JP791164",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "有孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "有孔承板",
+      "model_code": "JP791184",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "有孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "有孔承板",
+      "model_code": "JP791104",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "有孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "有孔承板",
+      "model_code": "JP791124",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "有孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "有孔承板",
+      "model_code": "JP791165",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "有孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "有孔承板",
+      "model_code": "JP791185",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "有孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "有孔承板",
+      "model_code": "JP791105",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "有孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "有孔承板",
+      "model_code": "JP791125",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "有孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "有孔承板",
+      "model_code": "JP791166",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "有孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "有孔承板",
+      "model_code": "JP791186",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "有孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "有孔承板",
+      "model_code": "JP791106",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "有孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "有孔承板",
+      "model_code": "JP791126",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "有孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "有孔承板",
+      "model_code": "JP791168",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "有孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "有孔承板",
+      "model_code": "JP791188",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "有孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "有孔承板",
+      "model_code": "JP791108",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "有孔承板",
+      "category_level1": "控制柜附件",
+      "category_level2": "有孔承板",
+      "model_code": "JP791128",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "电脑托盘",
+      "category_level1": "控制柜附件",
+      "category_level2": "电脑托盘",
+      "model_code": "JP930040",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "电脑托盘",
+      "category_level1": "控制柜附件",
+      "category_level2": "电脑托盘",
+      "model_code": "JP930050",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "电脑托盘",
+      "category_level1": "控制柜附件",
+      "category_level2": "电脑托盘",
+      "model_code": "JP930060",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "电脑托盘",
+      "category_level1": "控制柜附件",
+      "category_level2": "电脑托盘",
+      "model_code": "JP930080",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "电脑托盘",
+      "category_level1": "控制柜附件",
+      "category_level2": "电脑托盘",
+      "model_code": "JP930010",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "通风顶罩",
+      "category_level1": "控制柜附件",
+      "category_level2": "通风顶罩",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 80,
+        "height_mm": 600,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "通风顶罩",
+      "category_level1": "控制柜附件",
+      "category_level2": "通风顶罩",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": 80,
+        "height_mm": 600,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "通风顶罩",
+      "category_level1": "控制柜附件",
+      "category_level2": "通风顶罩",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": 80,
+        "height_mm": 600,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "通风顶罩",
+      "category_level1": "控制柜附件",
+      "category_level2": "通风顶罩",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": 80,
+        "height_mm": 600,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "通风顶罩",
+      "category_level1": "控制柜附件",
+      "category_level2": "通风顶罩",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": 100,
+        "height_mm": 800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "通风顶罩",
+      "category_level1": "控制柜附件",
+      "category_level2": "通风顶罩",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": 100,
+        "height_mm": 800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "通风顶罩",
+      "category_level1": "控制柜附件",
+      "category_level2": "通风顶罩",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": 100,
+        "height_mm": 800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "通风顶罩",
+      "category_level1": "控制柜附件",
+      "category_level2": "通风顶罩",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": 100,
+        "height_mm": 800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制柜附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 1800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制柜附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": null,
+        "height_mm": 1800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制柜附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": null,
+        "height_mm": 1800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制柜附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": null,
+        "height_mm": 1800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制柜附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 2000,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制柜附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": null,
+        "height_mm": 2000,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制柜附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": null,
+        "height_mm": 2000,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制柜附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": null,
+        "height_mm": 2000,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制柜附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 2200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制柜附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": null,
+        "height_mm": 2200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制柜附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": null,
+        "height_mm": 2200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "玻璃门",
+      "category_level1": "控制柜附件",
+      "category_level2": "玻璃门",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": null,
+        "height_mm": 2200,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "门限位器",
+      "category_level1": "控制柜附件",
+      "category_level2": "门限位器",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制柜附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 600,
+        "depth_mm": null,
+        "height_mm": 600,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制柜附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": null,
+        "height_mm": 600,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制柜附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": null,
+        "height_mm": 600,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制柜附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": null,
+        "height_mm": 600,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制柜附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 800,
+        "depth_mm": null,
+        "height_mm": 800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制柜附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1000,
+        "depth_mm": null,
+        "height_mm": 800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "防雨顶",
+      "category_level1": "控制柜附件",
+      "category_level2": "防雨顶",
+      "model_code": "",
+      "specification": {
+        "width_mm": 1200,
+        "depth_mm": null,
+        "height_mm": 800,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "填充安装板",
+      "category_level1": "配置变形",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "接地线-黄绿线",
+      "category_level1": "配置变形",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "接地线-编织带",
+      "category_level1": "配置变形",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "福马轮",
+      "category_level1": "配置变形",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "丝印",
+      "category_level1": "配置变形",
+      "category_level2": "",
+      "model_code": "印刷费",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "外部眉头(柜体顶板上方)",
+      "category_level1": "配置变形",
+      "category_level2": "",
+      "model_code": "所有型号",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "网版",
+      "category_level1": "配置变形",
+      "category_level2": "",
+      "model_code": "制版费",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "进线胶圈(含安装)",
+      "category_level1": "配置变形",
+      "category_level2": "",
+      "model_code": "所有型号",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "侧门",
+      "category_level1": "其他附件",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "隔板",
+      "category_level1": "其他附件",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "铜排",
+      "category_level1": "其他附件",
+      "category_level2": "",
+      "model_code": "所有型号",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    },
+    {
+      "item_name": "门加强筋",
+      "category_level1": "其他附件",
+      "category_level2": "",
+      "model_code": "",
+      "specification": {
+        "width_mm": null,
+        "depth_mm": null,
+        "height_mm": null,
+        "color": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<odoo>
+  <record id="extend_sales_team_crm_team_view_form" model="ir.ui.view">
+    <field name="name">京能 · crm_team_view_form</field>
+    <field name="model">crm.team</field>
+    <field name="inherit_id" ref="sales_team.crm_team_view_form"/>
+    <field name="priority">0</field>
+    <field name="arch" type="xml">
+      <xpath expr="/form/sheet/notebook/page/field[1]/kanban/templates/t/main/div/i" position="attributes">
+        <attribute name="aria-label">电子邮件</attribute>
+        <attribute name="title">电子邮件</attribute>
+      </xpath>
+    </field>
+  </record>
+</odoo>

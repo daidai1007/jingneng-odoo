@@ -1,0 +1,4 @@
+id,name,model_id,group_id/id,operation,domain
+sale_order_drawing_read,Sales drawings read,sale.order.drawing,sales_team.group_sale_salesman,r,"[('order_id', 'access', 'read')]"
+sale_order_drawing_write,Sales drawings edit,sale.order.drawing,sales_team.group_sale_salesman,cud,"[('order_id', 'access', 'write')]"
+sale_order_drawing_candidate_read,Sales drawing evidence read,sale.order.drawing.candidate,sales_team.group_sale_salesman,r,"[('drawing_id', 'access', 'read')]"

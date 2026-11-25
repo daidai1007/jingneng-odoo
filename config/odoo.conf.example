@@ -1,0 +1,16 @@
+[options]
+; scripts/jingneng.ps1 init writes the real values to ignored local files.
+admin_passwd = GENERATED_LOCAL_SECRET
+db_host = db
+db_port = 5432
+db_user = odoo
+db_password = GENERATED_LOCAL_SECRET
+addons_path = /mnt/jingneng/odoo/addons,/mnt/jingneng/addons
+data_dir = /var/lib/odoo
+http_interface = 0.0.0.0
+list_db = False
+dbfilter = ^jn_sales_
+log_level = info
+max_cron_threads = 0
+workers = 0
+; Do not connect a real outgoing mail server in the test environment.

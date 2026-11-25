@@ -1,0 +1,17 @@
+{
+  "sale.quotation_customer_table": "jn_sale_ui.quotation_customer_table",
+  "sale.customer_quotation_document": "jn_sale_ui.customer_quotation_document",
+  "sale.customer_quotation_html_container": "jn_sale_ui.customer_quotation_html_container",
+  "sale.action_jingneng_report_sales": "jn_sale_ui.action_jingneng_report_sales",
+  "sale.action_jingneng_report_people": "jn_sale_ui.action_jingneng_report_people",
+  "sale.action_jingneng_report_products": "jn_sale_ui.action_jingneng_report_products",
+  "sale.action_jingneng_report_customers": "jn_sale_ui.action_jingneng_report_customers",
+  "sale.jingneng_product_catalog_list": "jn_sale_ui.jingneng_product_catalog_list",
+  "sale.jingneng_product_catalog_search": "jn_sale_ui.jingneng_product_catalog_search",
+  "sale.sale_order_saved_margin_display": "jn_sale_ui.sale_order_saved_margin_display",
+  "sale.view_quotation_progress": "jn_sale_ui.view_quotation_progress",
+  "sale.sale_order_drawing_upload_form": "jn_sale_ui.sale_order_drawing_upload_form",
+  "sale.sale_order_drawing_selection_form": "jn_sale_ui.sale_order_drawing_selection_form",
+  "sale.sale_order_customer_feedback_form": "jn_sale_ui.sale_order_customer_feedback_form",
+  "sale.sale_order_saved_result_form": "jn_sale_ui.sale_order_saved_result_form"
+}

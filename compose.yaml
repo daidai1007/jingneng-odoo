@@ -1,0 +1,46 @@
+name: jingneng-sales-dev
+
+services:
+  db:
+    image: postgres:16.16
+    environment:
+      POSTGRES_DB: postgres
+      POSTGRES_USER: odoo
+      POSTGRES_PASSWORD: ${JN_DB_PASSWORD:?Run scripts/jingneng.ps1 init}
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD, pg_isready, -h, 127.0.0.1, -U, odoo, -d, postgres]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+
+  odoo:
+    image: ${JN_ODOO_IMAGE:-odoo:20.0-20261112}
+    depends_on:
+      db:
+        condition: service_healthy
+    entrypoint: [python3, /mnt/jingneng/odoo-bin]
+    command: [-c, /etc/odoo/jingneng.conf, -d, jn_sales_dev]
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONIOENCODING: utf-8
+      FC_LANG: zh-cn
+      JN_QUOTE_CLIENT_CONFIG: /run/secrets/quote_client_config
+    ports:
+      - "127.0.0.1:${JN_HTTP_PORT:-8090}:8069"
+    volumes:
+      - ./:/mnt/jingneng:ro
+      - ./jingneng/local/odoo.conf:/etc/odoo/jingneng.conf:ro
+      - odoo-data:/var/lib/odoo
+    mem_limit: 2g
+
+volumes:
+  pg-data:
+  odoo-data:
+
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: ${JN_DOCKER_SUBNET:-10.239.71.0/28}

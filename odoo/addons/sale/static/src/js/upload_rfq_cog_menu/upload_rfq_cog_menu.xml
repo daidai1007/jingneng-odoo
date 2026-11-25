@@ -9,7 +9,7 @@
                 onUploadComplete.bind="this.onUploadComplete"
             >
                 <t t-set-slot="toggler">
-                    <span>上传报价请求</span>
+                    <span>Upload Request For Quotation</span>
                 </t>
             </FileUploader>
         </DropdownItem>

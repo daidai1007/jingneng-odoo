@@ -73,19 +73,19 @@
         >
             <menuitem id="menu_reporting_sales"
                 name="Sales"
-                action="action_jingneng_report_sales"
+                action="action_order_report_all"
                 sequence="10"/>
             <menuitem id="menu_reporting_salespeople"
                 name="Salespersons"
-                action="action_jingneng_report_people"
+                action="action_order_report_salesperson"
                 sequence="20"/>
             <menuitem id="menu_reporting_product"
                 name="Products"
-                action="action_jingneng_report_products"
+                action="action_order_report_products"
                 sequence="30"/>
             <menuitem id="menu_reporting_customer"
                 name="Customers"
-                action="action_jingneng_report_customers"
+                action="action_order_report_customers"
                 sequence="40"/>
 
         </menuitem>
