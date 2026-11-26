@@ -17,6 +17,32 @@ class TestSalesCatalogue(TransactionCase):
         variants = [row for item in catalogue.values() for row in item.get("catalog_rows", [])]
         self.assertEqual(len(variants), 234)
         self.assertTrue(all("price" not in row and "cost" not in row for row in variants))
+        self.assertTrue(catalogue["侧门"]["product_ids"])
+
+    def test_product_page_contains_all_attachment_entries(self):
+        category = self.env.ref("jn_sale_catalog.jingneng_product_category_attachment")
+        products = self.env["product.template"].search([("categ_id", "=", category.id)])
+        self.assertEqual(len(products), 71)
+        self.assertEqual(self.env["product.template"].get_jingneng_product_catalog_counts()["jingneng_attachment"], 71)
+        self.assertEqual(len(products.filtered(lambda p: p.name in ("内门", "玻璃门", "防雨顶"))), 6)
+
+    def test_attachment_sync_preserves_existing_values_without_duplicates(self):
+        category = self.env.ref("jn_sale_catalog.jingneng_product_category_attachment")
+        products = self.env["product.template"].search([("categ_id", "=", category.id)])
+        product = products[0]
+        product.write({"default_code": "EXISTING-ACCESSORY", "list_price": 123.45})
+        for _ in range(2):
+            result = self.env["product.template"]._sync_jingneng_accessory_catalog()
+            self.assertEqual(result["created"], 0)
+        self.assertEqual(self.env["product.template"].search_count([("categ_id", "=", category.id)]), 71)
+        self.assertEqual(product.default_code, "EXISTING-ACCESSORY")
+        self.assertEqual(product.list_price, 123.45)
+
+    def test_product_entries_do_not_hide_rule_variants(self):
+        catalogue = self.env["product.template"]._accessory_catalog_for_company(self.env.company)
+        self.assertTrue(all(item["product_ids"] for item in catalogue.values()))
+        self.assertEqual(sum(len(item["catalog_rows"]) for item in catalogue.values()), 234)
+        self.assertEqual({row["category_level1"] for row in catalogue["内门"]["catalog_rows"]}, {"控制柜附件", "控制箱附件"})
 
     def test_product_picker_uses_cabinet_category(self):
         domain = self.env["sale.order.line"]._domain_product_id()

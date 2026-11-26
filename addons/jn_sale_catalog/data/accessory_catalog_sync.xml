@@ -1,0 +1,3 @@
+<odoo>
+    <function model="product.template" name="_sync_jingneng_accessory_catalog"/>
+</odoo>
