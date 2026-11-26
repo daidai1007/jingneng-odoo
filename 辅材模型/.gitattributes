@@ -1,0 +1,4 @@
+# Preserve original bytes; CAD and Blender models use Git LFS.
+*.SLDPRT filter=lfs diff=lfs merge=lfs -text
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.xlsx binary -text
