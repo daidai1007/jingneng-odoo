@@ -1,0 +1,186 @@
+<odoo>
+    <record id="category_auxiliary" model="product.category">
+        <field name="name">辅材</field>
+    </record>
+    <record id="auxiliary_bom_line_form" model="ir.ui.view">
+        <field name="name">jn.auxiliary.bom.line.form</field>
+        <field name="model">jn.auxiliary.bom.line</field>
+        <field name="arch" type="xml">
+            <form create="0" edit="0" delete="0">
+                <group>
+                    <group>
+                        <field name="source"/>
+                        <field name="cabinet_series"/>
+                        <field name="configuration"/>
+                        <field name="material_code"/>
+                        <field name="source_name"/>
+                        <field name="specification"/>
+                        <field name="material"/>
+                    </group>
+                    <group>
+                        <field name="pieces_per_unit"/>
+                        <field name="quantity"/>
+                        <field name="coating_area"/>
+                        <field name="has_unit_price" invisible="True" groups="sales_team.group_sale_manager"/>
+                        <field name="unit_price" invisible="not has_unit_price" groups="sales_team.group_sale_manager"/>
+                        <field name="has_line_total" invisible="True" groups="sales_team.group_sale_manager"/>
+                        <field name="line_total" invisible="not has_line_total" groups="sales_team.group_sale_manager"/>
+                    </group>
+                </group>
+                <group><field name="note"/></group>
+            </form>
+        </field>
+    </record>
+    <record id="cabinet_cost_line_form" model="ir.ui.view">
+        <field name="name">jn.cabinet.cost.line.form</field>
+        <field name="model">jn.cabinet.cost.line</field>
+        <field name="arch" type="xml">
+            <form create="0" edit="0" delete="0">
+                <group>
+                    <group>
+                        <field name="cabinet_series"/>
+                        <field name="kind"/>
+                        <field name="entry_type"/>
+                        <field name="item" invisible="not item"/>
+                        <field name="configuration" invisible="not configuration"/>
+                    </group>
+                    <group>
+                        <field name="basis" invisible="not basis"/>
+                        <field name="specification" invisible="not specification"/>
+                        <field name="material" invisible="not material"/>
+                        <field name="thickness" invisible="not thickness"/>
+                        <field name="weight_kg" invisible="not weight_kg"/>
+                        <field name="quantity" invisible="not quantity"/>
+                        <field name="reference_cost" invisible="not reference_cost"/>
+                        <field name="formula_cost" invisible="not formula_cost"/>
+                    </group>
+                </group>
+                <group>
+                    <field name="expression" invisible="not expression"/>
+                    <field name="source"/>
+                    <field name="formula_source" invisible="not formula_source"/>
+                    <field name="note" invisible="not note"/>
+                </group>
+            </form>
+        </field>
+    </record>
+    <record id="product_cabinet_auxiliary_form" model="ir.ui.view">
+        <field name="name">product.template.form.jn.cabinet.auxiliary</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_only_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='general_information']" position="after">
+                <page name="cabinet_auxiliary_bom" string="辅材清单" groups="sales_team.group_sale_salesman"
+                      invisible="not jn_has_cabinet_auxiliary_catalog">
+                    <field name="jn_has_cabinet_auxiliary_catalog" invisible="True"/>
+                    <p class="text-muted mb-2" invisible="jn_cabinet_auxiliary_ids">该柜型暂未导入辅材 BOM。</p>
+                    <field name="jn_cabinet_auxiliary_ids" readonly="1" nolabel="1"
+                           invisible="not jn_cabinet_auxiliary_ids"
+                           context="{'form_view_ref': 'jn_auxiliary_catalog.auxiliary_bom_line_form'}">
+                        <list string="辅材清单" create="0" edit="0" delete="0" limit="40" default_order="source asc">
+                            <field name="source"/>
+                            <field name="configuration" optional="hide"/>
+                            <field name="material_code"/>
+                            <field name="source_name" string="辅材名称"/>
+                            <field name="specification"/>
+                            <field name="material" optional="hide"/>
+                            <field name="pieces_per_unit" optional="hide"/>
+                            <field name="quantity"/>
+                            <field name="has_unit_price" column_invisible="True" groups="sales_team.group_sale_manager"/>
+                            <field name="unit_price" invisible="not has_unit_price" groups="sales_team.group_sale_manager" optional="show"/>
+                            <field name="note" optional="hide"/>
+                        </list>
+                    </field>
+                </page>
+                <page name="cabinet_plate_materials" string="板材清单" groups="sales_team.group_sale_manager"
+                      invisible="not jn_has_cabinet_auxiliary_catalog">
+                    <p class="text-muted mb-2" invisible="jn_cabinet_plate_rule_ids or jn_cabinet_material_weight_ids">该柜型暂无板材资料。</p>
+                    <widget name="jn_plate_weight" invisible="not jn_cabinet_plate_rule_ids"/>
+                    <div class="mb-3" invisible="not jn_cabinet_plate_rule_ids">
+                        <h6>原表板件明细与展开面积公式</h6>
+                        <field name="jn_cabinet_plate_rule_ids" readonly="1" nolabel="1">
+                            <list create="0" edit="0" delete="0" limit="20">
+                                <field name="basis" string="板厚方案" class="text-wrap"/>
+                                <field name="configuration" string="门型" width="125px" class="text-wrap"/>
+                                <field name="item" string="板件" class="text-wrap"/>
+                                <field name="thickness" string="料厚 (mm)" width="100px"/>
+                                <field name="material" string="固定材质" optional="show"/>
+                                <field name="expression" string="展开面积公式（㎡）" class="text-wrap"/>
+                                <field name="quantity" string="数量规则" class="text-wrap"/>
+                            </list>
+                        </field>
+                    </div>
+                    <div invisible="not jn_cabinet_material_weight_ids">
+                        <h6>整柜材料重量</h6>
+                        <field name="jn_cabinet_material_weight_ids" readonly="1" nolabel="1">
+                            <list create="0" edit="0" delete="0" limit="24">
+                                <field name="item" string="型号"/>
+                                <field name="configuration" optional="show"/>
+                                <field name="specification" width="165px"/>
+                                <field name="material" string="原表材质"/>
+                                <field name="weight_kg" width="140px"/>
+                            </list>
+                        </field>
+                    </div>
+                </page>
+                <page name="cabinet_coating_cost" string="喷塑清单" groups="sales_team.group_sale_manager"
+                      invisible="not jn_has_cabinet_auxiliary_catalog">
+                    <p class="text-muted mb-2" invisible="jn_cabinet_coating_rule_ids or jn_cabinet_coating_spec_ids">该柜型暂无喷塑资料。</p>
+                    <div class="mb-3" invisible="not jn_cabinet_coating_rule_ids">
+                        <h6>零件喷塑面积公式</h6>
+                        <field name="jn_cabinet_coating_rule_ids" readonly="1" nolabel="1">
+                            <list create="0" edit="0" delete="0" limit="16">
+                                <field name="basis" string="板厚条件"/>
+                                <field name="configuration" string="门型"/>
+                                <field name="item" string="喷塑零件"/>
+                                <field name="expression" string="面积公式（㎡）" class="text-wrap"/>
+                                <field name="quantity" string="数量规则" class="text-wrap"/>
+                            </list>
+                        </field>
+                    </div>
+                    <div invisible="not jn_cabinet_coating_spec_ids">
+                        <h6>规格成本参考</h6>
+                        <field name="jn_cabinet_coating_spec_ids" readonly="1" nolabel="1">
+                            <list create="0" edit="0" delete="0" limit="24">
+                                <field name="item" string="型号" optional="show"/>
+                                <field name="configuration" optional="show"/>
+                                <field name="specification" width="165px"/>
+                                <field name="material"/>
+                                <field name="quantity" string="材料面积（㎡）" optional="show"/>
+                                <field name="reference_cost" width="132px"/>
+                                <field name="formula_cost" width="132px"/>
+                            </list>
+                        </field>
+                    </div>
+                </page>
+                <page name="cabinet_labor_cost" string="人工清单" groups="sales_team.group_sale_manager"
+                      invisible="not jn_has_cabinet_auxiliary_catalog">
+                    <p class="text-muted mb-2" invisible="jn_cabinet_labor_rule_ids or jn_cabinet_labor_spec_ids">该柜型暂无人工资料。</p>
+                    <div class="mb-3" invisible="not jn_cabinet_labor_rule_ids">
+                        <h6>按材质的人工公式</h6>
+                        <field name="jn_cabinet_labor_rule_ids" readonly="1" nolabel="1">
+                            <list create="0" edit="0" delete="0">
+                                <field name="material" width="130px"/>
+                                <field name="expression" string="人工成本公式（元/台）" class="text-wrap"/>
+                            </list>
+                        </field>
+                    </div>
+                    <div invisible="not jn_cabinet_labor_spec_ids">
+                        <h6>规格成本参考</h6>
+                        <field name="jn_cabinet_labor_spec_ids" readonly="1" nolabel="1">
+                            <list create="0" edit="0" delete="0" limit="24">
+                                <field name="item" string="型号" optional="show"/>
+                                <field name="configuration" optional="show"/>
+                                <field name="specification" width="165px"/>
+                                <field name="material"/>
+                                <field name="quantity" string="计价重量（kg）" optional="show"/>
+                                <field name="reference_cost" width="132px"/>
+                                <field name="formula_cost" width="132px"/>
+                            </list>
+                        </field>
+                    </div>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

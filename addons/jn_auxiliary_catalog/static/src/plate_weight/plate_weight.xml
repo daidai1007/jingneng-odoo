@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+  <t t-name="jn_auxiliary_catalog.PlateWeight">
+    <section class="mb-4 pb-3 border-bottom" aria-label="板材重量计算">
+      <h6>板材重量计算</h6>
+      <fieldset t-if="this.state.options and this.state.options.doors.length" t-att-disabled="this.state.busy">
+        <div class="row g-2 mb-2">
+          <label t-if="this.state.options.specifications.length" class="col-12 col-md-6">
+            参考规格
+            <select name="plate_specification" class="form-select form-select-sm mt-1" t-att-value="this.state.specification" t-on-change="this.chooseSpecification">
+              <option value="" t-att-selected="!this.state.specification">手动填写尺寸</option>
+              <option t-foreach="this.state.options.specifications" t-as="spec" t-key="spec.id"
+                      t-att-value="spec.id" t-att-selected="spec.id.toString() === this.state.specification" t-esc="spec.label"/>
+            </select>
+          </label>
+          <label class="col-6 col-md-3">
+            材质
+            <select name="material" class="form-select form-select-sm mt-1" t-on-change="this.edit">
+              <option value="" t-att-selected="!this.state.configuration.material">请选择</option>
+              <option t-foreach="this.state.options.materials" t-as="material" t-key="material"
+                      t-att-value="material" t-att-selected="material === this.state.configuration.material" t-esc="material"/>
+            </select>
+          </label>
+          <label class="col-6 col-md-3">
+            门型
+            <select name="door" class="form-select form-select-sm mt-1" t-on-change="this.edit">
+              <option value="" t-att-selected="!this.state.configuration.door">请选择</option>
+              <option t-foreach="this.state.options.doors" t-as="door" t-key="door.code"
+                      t-att-value="door.code" t-att-selected="door.code === this.state.configuration.door" t-esc="door.label"/>
+            </select>
+          </label>
+        </div>
+        <div class="row g-2 mb-2">
+          <label class="col-6 col-md">
+            宽度 (mm)
+            <input name="width" type="number" min="0" step="any" class="form-control form-control-sm mt-1" t-att-value="this.state.configuration.width" t-on-input="this.edit"/>
+          </label>
+          <label class="col-6 col-md">
+            深度 (mm)
+            <input name="depth" type="number" min="0" step="any" class="form-control form-control-sm mt-1" t-att-value="this.state.configuration.depth" t-on-input="this.edit"/>
+          </label>
+          <label class="col-6 col-md">
+            高度 (mm)
+            <input name="height" type="number" min="0" step="any" class="form-control form-control-sm mt-1" t-att-value="this.state.configuration.height" t-on-input="this.edit"/>
+          </label>
+          <label class="col-6 col-md">
+            柜体料厚 (mm)
+            <input name="thickness" type="number" min="1.5" max="20" step="any" class="form-control form-control-sm mt-1"
+                   t-att-readonly="!this.state.options.flexible_thickness" t-att-value="this.state.configuration.thickness" t-on-input="this.edit"/>
+          </label>
+          <label class="col-6 col-md">
+            废料系数
+            <input name="waste_factor" type="number" min="0" max="10" step="any" class="form-control form-control-sm mt-1" t-att-value="this.state.configuration.waste_factor" t-on-input="this.edit"/>
+          </label>
+        </div>
+        <div class="d-flex flex-wrap gap-2 align-items-center justify-content-between">
+          <small class="text-muted" t-att-title="this.state.options.version">标准板件 · 报价规则版本 <t t-esc="this.state.options.version"/></small>
+          <button type="button" class="btn btn-primary btn-sm" t-att-disabled="!this.ready" t-on-click="this.calculate">
+            <t t-if="this.state.busy">正在计算…</t><t t-else="">计算重量</t>
+          </button>
+        </div>
+      </fieldset>
+      <p t-if="this.state.options and !this.state.options.doors.length" class="text-muted mb-0">当前规则版本没有此柜型的板件重量明细。</p>
+      <div t-if="this.state.error" class="alert alert-warning mt-2 mb-0" role="alert" t-esc="this.state.error"/>
+      <div t-if="this.state.result" class="table-responsive mt-3" aria-live="polite">
+        <table class="table table-sm mb-0" aria-label="板件重量明细">
+          <thead class="table-light">
+            <tr><th scope="col">板件</th><th scope="col">材质</th><th scope="col" class="text-end">料厚 (mm)</th><th scope="col" class="text-end">单件净重 (kg)</th><th scope="col" class="text-end">数量</th><th scope="col" class="text-end">净重小计 (kg)</th></tr>
+          </thead>
+          <tbody>
+            <tr t-foreach="this.state.result.parts" t-as="part" t-key="part_index">
+              <td t-esc="part.item"/><td t-esc="part.material"/>
+              <td class="text-end" t-esc="part.thickness"/>
+              <td class="text-end" t-esc="this.formatKg(part.unit_weight)"/>
+              <td class="text-end" t-esc="part.quantity"/>
+              <td class="text-end" t-esc="this.formatKg(part.net_weight)"/>
+            </tr>
+          </tbody>
+          <tfoot class="table-light">
+            <tr><th scope="row" colspan="5" class="text-end">整柜板材净重</th><td class="text-end fw-bold text-nowrap"><t t-esc="this.formatKg(this.state.result.net_weight)"/> kg</td></tr>
+            <tr><th scope="row" colspan="5" class="text-end">计价重量（废料系数 <t t-esc="this.state.result.waste_factor"/>）</th><td class="text-end fw-bold text-nowrap"><t t-esc="this.formatKg(this.state.result.billable_weight)"/> kg</td></tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+  </t>
+</templates>
